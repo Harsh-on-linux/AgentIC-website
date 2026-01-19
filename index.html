@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent-IC | The Terminal Coding Agent</title>
+    <meta name="description" content="Agent-IC is a powerful, concise terminal-based coding agent.">
+    <!-- Google Fonts: JetBrains Mono for that coding feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="glitch-wrapper">
+                <!-- Data-text is for the glitch effect duplication if we add it, mainly just big gradient text here -->
+                <h1 class="agent-title" data-text="AGENT-IC">
+                    <pre class="figlet-text">
+    ___                         __      ____  ______      ________    ____
+   /   |   ____  ___    ____   / /_    /  _/ / ____/     / ____/ /   /  _/
+  / /| |  / __ \/ _ \  / __ \ / __/ -- / /  / /         / /   / /    / /  
+ / ___ | / /_/ /  __/ / / / // /_    _/ /  / /___      / /___/ /____/ /   
+/_/  |_| \__, /\___/ /_/ /_/ \__/   /___/  \____/      \____/_____/___/   
+        /____/                                                         
+                    </pre>
+                </h1>
+            </div>
+            <p class="tagline">Your AI Coding Companion</p>
+
+            <div class="hero-install">
+                <div class="command-box" onclick="copyCommand()">
+                    <span class="prompt">$</span>
+                    <span class="cmd-text">npm i -g @hkyadav/agent-ic</span>
+                    <span class="copy-icon" id="copy-feedback">📋</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Terminal Demo Section -->
+        <section class="terminal-showcase">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="window-buttons">
+                        <span class="btn close"></span>
+                        <span class="btn minimize"></span>
+                        <span class="btn maximize"></span>
+                    </div>
+                    <span class="terminal-title">user@machine:~/projects</span>
+                </div>
+                <div class="terminal-body" id="terminal-content">
+                    <!-- JS will inject typing text here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="features">
+            <div class="feature-card">
+                <h3>> Cool</h3>
+                <p>Designed for aesthetics and performance.</p>
+            </div>
+            <div class="feature-card">
+                <h3>> Concise</h3>
+                <p>Minimal overhead. Maximum power.</p>
+            </div>
+            <div class="feature-card">
+                <h3>> Agentic</h3>
+                <p>Autonomous task execution.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Built for the terminal.</p>
+            <div class="socials">
+                <a href="#">GitHub</a>
+                <a href="#">NPM</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
